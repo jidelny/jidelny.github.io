@@ -6,6 +6,8 @@ on:
     # přesné okno 6–12 h hlídá build.mjs
     - cron: "*/15 4-10 * * *"
   workflow_dispatch: # ruční spuštění tlačítkem "Run workflow"
+  push: # každá změna v repozitáři (nahrání souboru) stránku hned znovu sestaví
+    branches: [main]
 
 permissions:
   contents: write
@@ -33,7 +35,7 @@ jobs:
         id: build
         run: node build.mjs
         env:
-          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+          FORCE: ${{ github.event_name != 'schedule' }}
 
       - if: steps.build.outputs.skip != 'true'
         uses: actions/configure-pages@v5
