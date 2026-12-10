@@ -698,7 +698,7 @@ function renderPage(results, today) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Polední menu – ${esc(today.label)}</title>
+<title>Polední menu</title>
 <link rel="icon" href="${LOGO_FAVICON}">
 <meta property="og:title" content="Polední menu">
 <meta property="og:description" content="Dnešní obědy na jednom místě: Sabroso, Jídelna Vinice, Vidličky a nože, Gutovka.">
