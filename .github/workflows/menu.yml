@@ -4,7 +4,7 @@ on:
   schedule:
     # každých 15 minut mezi 4:00 a 10:45 UTC (= 5–12 h v Praze v zimě i v létě);
     # přesné okno 6–12 h hlídá build.mjs
-    - cron: "*/15 4-10 * * *"
+    - cron: "2-59/20 6-11 * * *"
   workflow_dispatch: # ruční spuštění tlačítkem "Run workflow"
   push: # každá změna v repozitáři (nahrání souboru) stránku hned znovu sestaví
     branches: [main]
